@@ -1,3 +1,6 @@
+[Original](https://moodle.isel.pt/pluginfile.php?file=%2F85043%2Fmod_resource%2Fcontent%2F6%2FTrabalho-SI2-1516V.pdf)
+
+
 Planeamento
 As datas importantes a recordar são: • Lançamento do enunciado: 08 de Março de 2016 • Entrega intermédia (Fase 1): 02 de Maio de 2016 • Entrega intermédia (Fase 2): 13 de Julho de 2016
 Cada entrega intermédia tem de incluir o relatório e código (se houver) referentes a essa fase. O relatório deve ser conciso e apresentar a justiﬁcação de todas as decisões tomadas. Tem de indicar a composição do grupo, a unidade curricular e a fase do trabalho que relata. Caso tenha adendas e/ou correcções a fazer a modelos já entregues, deve enumerar cada uma de forma explícita no relatório seguinte. Entregas sem relatório não serão consideradas. Cada fase do trabalho terá de ser mostrada ao docente a funcionar, em data e local a combinar.

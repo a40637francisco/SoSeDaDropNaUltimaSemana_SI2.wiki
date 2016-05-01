@@ -7,3 +7,5 @@
 
 ## Information
 * Use [Draw.io](https://www.draw.io/) to view the EA Model, by opening the html file located in the code section
+
+https://trello.com/b/d8O20Pir/si2
